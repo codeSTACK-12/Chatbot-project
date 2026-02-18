@@ -1,6 +1,6 @@
 import string
 
-# Predefined responses
+# Predefined data given to the chatbot
 responses = {
     "greeting": "Hello! How can I assist you today?",
     "order_status": "Please provide your order ID to check the status.",
@@ -10,7 +10,7 @@ responses = {
     "goodbye": "Thank you for contacting us. Have a great day!"
 }
 
-# Keywords for intent recognition
+# Keywords to recognise 
 intents = {
     "greeting": ["hello", "hi", "hey"],
     "order_status": ["order", "status", "track"],
